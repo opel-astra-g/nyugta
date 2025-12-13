@@ -51,12 +51,12 @@ def kozepso_resz(tetel_ertek_sum, szervizdij, szelesseg):
     egyenlo_sor(szelesseg)
 
     print("Összesen:", end="")
-    szokoz_print(szelesseg-(len("Összesen:") + len(str(tetel_ertek_sum)) + 3))
-    print(tetel_ertek_sum, "Ft")
+    szokoz_print(szelesseg - (len("Összesen:") + len(str(round(tetel_ertek_sum, 2))) + 3))
+    print(round(tetel_ertek_sum, 2), "Ft")
 
     print("Szervízdíj:", end="")
-    szokoz_print(szelesseg-(len("Szervízdíj:") + len(str(szervizdij)) + 3))
-    print(szervizdij, "Ft")
+    szokoz_print(szelesseg-(len("Szervízdíj:") + len(str(round(szervizdij, 2))) + 3))
+    print(round(szervizdij, 2), "Ft")
 
     egyenlo_sor(szelesseg)
 
