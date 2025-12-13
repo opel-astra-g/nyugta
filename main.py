@@ -134,7 +134,7 @@ def adat_bekeres():
     if sok_adat == "nem" or sok_adat == "":
         tetel_nevek = ["tétel1", "tétel2", "tétel3"]
         tetel_ertekek = [1234.20, 45.12, 232.35]
-        szervizdij = 151.17
+        szervizdij = round(sum(tetel_ertekek) * 0.1, 2)
         ceg_nev = "CÉG"
     else:
         hany_tetel = int(input("Hány tétel legyen a számlán: "))
